@@ -8,7 +8,8 @@ import { Countdown } from "./components/Countdown/Countdown";
 import { Input } from "./components/Input/Input";
 import { Cycles } from "./components/Cycles";
 import { Button } from "./components/Button/Button";
-import { PlayCircleIcon, StopCircleIcon } from "lucide-react";
+import { PlayCircleIcon } from "lucide-react";
+import { Footer } from "./components/Footer/Footer";
 
 export function App() {
     return (
@@ -48,6 +49,10 @@ export function App() {
                         <Button icon={<PlayCircleIcon />} />
                     </div>
                 </form>
+            </Container>
+
+            <Container>
+                <Footer />
             </Container>
         </>
     );
