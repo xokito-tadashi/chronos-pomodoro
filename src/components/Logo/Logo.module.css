@@ -1,0 +1,25 @@
+.logo {
+    padding-top: 3.2rem;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    font-size: 4.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--primary);
+    transition: all .2s ease-in-out;
+}
+
+.logo-link:hover{
+    filter: brightness(70%);
+}
+
+.logo-link svg {
+    width: 6.4rem;
+    height: 6.4rem;
+}
