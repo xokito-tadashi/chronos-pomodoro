@@ -46,7 +46,6 @@ export function App() {
 
                     <div className="form-row">
                         <Button icon={<PlayCircleIcon />} />
-                        <Button icon={<StopCircleIcon />} color="red"/>
                     </div>
                 </form>
             </Container>
