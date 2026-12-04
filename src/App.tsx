@@ -7,6 +7,8 @@ import { Menu } from "./components/Menu/Menu";
 import { Countdown } from "./components/Countdown/Countdown";
 import { Input } from "./components/Input/Input";
 import { Cycles } from "./components/Cycles";
+import { Button } from "./components/Button/Button";
+import { PlayCircleIcon, StopCircleIcon } from "lucide-react";
 
 export function App() {
     return (
@@ -26,7 +28,12 @@ export function App() {
             <Container>
                 <form action="" className="form">
                     <div className="form-row">
-                        <Input type="text" id="tarefa" labelText="Tarefa" placeholder="Digite sua tarefa" required/>
+                        <Input
+                            type="text"
+                            id="tarefa"
+                            labelText="Tarefa"
+                            placeholder="Digite sua tarefa"
+                        />
                     </div>
 
                     <div className="form-row">
@@ -34,11 +41,12 @@ export function App() {
                     </div>
 
                     <div className="form-row">
-                        <Cycles/>
+                        <Cycles />
                     </div>
 
                     <div className="form-row">
-                        <button>Enviar</button>
+                        <Button icon={<PlayCircleIcon />} />
+                        <Button icon={<StopCircleIcon />} color="red"/>
                     </div>
                 </form>
             </Container>
