@@ -2,8 +2,8 @@ import "./styles/theme.css";
 import "./styles/global.css";
 
 import { Container } from "./components/Container";
-import { Heading } from "./components/Heading/Heading";
 import { Logo } from "./components/Logo/Logo";
+import { Menu } from "./components/Menu/Menu";
 
 export function App() {
     return (
@@ -13,7 +13,7 @@ export function App() {
             </Container>
 
             <Container>
-                <Heading>Menu</Heading>
+                <Menu/>
             </Container>
         </>
     );
