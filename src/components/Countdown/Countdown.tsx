@@ -1,5 +1,11 @@
+
+import { useTaskContext } from "../../contexts/TaskContext";
 import styles from "./Countdown.module.css";
 
+
 export function Countdown() {
-    return <div className={styles.countdown}>00:00</div>;
+    const {state} = useTaskContext()
+    // console.log(taskContext);
+    
+    return <div className={styles.countdown}>{state.formattedSecondsRemaining}</div>;
 }
