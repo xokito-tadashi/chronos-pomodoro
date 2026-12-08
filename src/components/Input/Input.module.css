@@ -8,6 +8,7 @@
 
     text-align: center;
     font-size: 1.8rem;
+    color: var(--text-over-primary-dark);
 
     padding: 0.8rem;
 }
