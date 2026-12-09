@@ -48,7 +48,7 @@ export function Form() {
                 config: { ...prevState.config },
                 activeTask: newTask,
                 currentCycle: nextCycle,
-                secondsRemaining, //quando a chave e o valor são iguais, podemos colocar uma vez o nome //Todo
+                secondsRemaining, //quando a chave e o valor são iguais, podemos colocar uma vez o nome
                 formattedSecondsRemaining:
                     formatSecondsToMinutes(secondsRemaining),
                 tasks: [...prevState.tasks, newTask],
