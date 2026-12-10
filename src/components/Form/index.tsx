@@ -8,13 +8,17 @@ import { useTaskContext } from "../../contexts/TaskContext/useTaskContext";
 import { getNextCycle } from "../../utils/getNextCycle";
 import { getNextCycleType } from "../../utils/getNextCycleType";
 import { TaskActionTypes } from "../../contexts/TaskContext/taskActions";
+import { Tips } from "../Tips";
 
 export function Form() {
     // const [taskName, setTaskName] = useState('') //acompanha a atualização do input em tempo real, sempre renderiza a tela
     const taskNameInput = useRef<HTMLInputElement>(null);
     const { state, dispatch } = useTaskContext();
+
     const nextCycle = getNextCycle(state.currentCycle);
     const nextCycleType = getNextCycleType(nextCycle);
+
+
 
     function handleCreateNewTask(event: React.SubmitEvent<HTMLFormElement>) {
         event.preventDefault();
@@ -44,7 +48,7 @@ export function Form() {
     }
 
     function handleInterruptTask() {
-        dispatch({type: TaskActionTypes.INTERRUPT_TASK})
+        dispatch({ type: TaskActionTypes.INTERRUPT_TASK });
     }
 
     return (
@@ -63,9 +67,7 @@ export function Form() {
             </div>
 
             <div className="form-row">
-                <p>
-                    O próximo intervalo é de {state.config[nextCycleType]} min
-                </p>
+                <Tips/>
             </div>
 
             {state.currentCycle > 0 && (
