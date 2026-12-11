@@ -7,8 +7,8 @@ export const initialTaskState: TaskStateModel = {
     activeTask: null,
     currentCycle: 0,
     config: {
-        work: 25,
-        short: 5,
-        long: 15,
+        work: 1,
+        short: 1,
+        long: 1,
     },
 };

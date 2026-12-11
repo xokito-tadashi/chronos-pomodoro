@@ -18,16 +18,12 @@ export function Form() {
     const nextCycle = getNextCycle(state.currentCycle);
     const nextCycleType = getNextCycleType(nextCycle);
 
-
-
     function handleCreateNewTask(event: React.SubmitEvent<HTMLFormElement>) {
         event.preventDefault();
 
         if (taskNameInput.current === null) return;
 
         const taskName = taskNameInput.current.value.trim();
-
-        console.log(taskName);
 
         if (!taskName) {
             alert("Digite o nome da tarefa!");
@@ -67,7 +63,7 @@ export function Form() {
             </div>
 
             <div className="form-row">
-                <Tips/>
+                <Tips />
             </div>
 
             {state.currentCycle > 0 && (
