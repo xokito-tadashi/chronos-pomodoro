@@ -9,6 +9,7 @@ import { getNextCycle } from "../../utils/getNextCycle";
 import { getNextCycleType } from "../../utils/getNextCycleType";
 import { TaskActionTypes } from "../../contexts/TaskContext/taskActions";
 import { Tips } from "../Tips";
+import { toastifyAdapter } from "../../adapters/toastifyAdapter";
 
 export function Form() {
     // const [taskName, setTaskName] = useState('') //acompanha a atualização do input em tempo real, sempre renderiza a tela
@@ -26,7 +27,7 @@ export function Form() {
         const taskName = taskNameInput.current.value.trim();
 
         if (!taskName) {
-            alert("Digite o nome da tarefa!");
+            toastifyAdapter.warn("Digite o nome da tarefa!");
             return;
         }
 
@@ -41,10 +42,14 @@ export function Form() {
         };
 
         dispatch({ type: TaskActionTypes.START_TASK, payload: newTask });
+
+        toastifyAdapter.success('Tarefa iniciada!')
     }
 
     function handleInterruptTask() {
         dispatch({ type: TaskActionTypes.INTERRUPT_TASK });
+        toastifyAdapter.dismiss()
+        toastifyAdapter.error('Tarefa interrompida!')
     }
 
     return (
